@@ -16,6 +16,12 @@ NSString *_formatProductID(uint16_t product_id) {
 		RET_PID("AirPods 3");
 	case 8207:
 		RET_PID("AirPods 2");
+	case 8237:
+		RET_PID("AirPods Max 2");
+	case 8223:
+		RET_PID("AirPods Max, USB-C");
+	case 8202:
+		RET_PID("AirPods Max, Lightning");
 	case 8214:
 		RET_PID("Beats Studio Buds +");
 	case 8209:
